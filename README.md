@@ -94,6 +94,6 @@ The tests run offline.
 
 ## Background
 
-This is the decision core of Polaris, a larger private workstation I use daily, rewritten in English as a standalone package. I define the requirements, the architecture and the acceptance tests. The code is written with AI coding agents under my review.
+This is the decision core of Polaris, a larger private project, rewritten in English as a standalone package. I define the requirements, the architecture and the acceptance tests. The code is written with AI coding agents under my review.
 
 [David Perron](https://github.com/DavidPERRON), [Aequitas Consultus](https://www.aequitus.net). MIT licence.
