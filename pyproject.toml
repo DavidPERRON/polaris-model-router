@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polaris-model-router"
+version = "0.1.0"
+description = "Pick the cheapest language model that clears a measured quality floor, and estimate a project's cost before running it."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "David Perron" }]
+keywords = ["llm", "model-router", "cost-optimization", "evaluation", "ai-governance", "openrouter"]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+polaris = "polaris.__main__:main"
+
+[tool.setuptools]
+packages = ["polaris"]
+
+[tool.setuptools.package-data]
+polaris = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

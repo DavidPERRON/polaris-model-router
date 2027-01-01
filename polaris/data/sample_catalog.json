@@ -1,0 +1,271 @@
+{
+ "note": "Fictional vendors, prices and scores, for tests and demos only.",
+ "data": [
+  {
+   "id": "acme/nano",
+   "name": "acme/nano",
+   "pricing": {
+    "prompt": "0.0000000500",
+    "completion": "0.0000002000"
+   },
+   "context_length": 128000,
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ]
+   },
+   "benchmarks": {
+    "artificial_analysis": {
+     "intelligence_index": 18,
+     "coding_index": 15,
+     "agentic_index": 12,
+     "finance_and_accounting_index": 15,
+     "legal_index": 13
+    }
+   }
+  },
+  {
+   "id": "acme/small",
+   "name": "acme/small",
+   "pricing": {
+    "prompt": "0.0000002000",
+    "completion": "0.0000008000",
+    "input_cache_read": "0.0000000200"
+   },
+   "context_length": 200000,
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image"
+    ]
+   },
+   "benchmarks": {
+    "artificial_analysis": {
+     "intelligence_index": 31,
+     "coding_index": 28,
+     "agentic_index": 25,
+     "finance_and_accounting_index": 28,
+     "legal_index": 26
+    }
+   }
+  },
+  {
+   "id": "acme/large",
+   "name": "acme/large",
+   "pricing": {
+    "prompt": "0.0000030000",
+    "completion": "0.0000150000",
+    "input_cache_read": "0.0000003000"
+   },
+   "context_length": 400000,
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image"
+    ]
+   },
+   "benchmarks": {
+    "artificial_analysis": {
+     "intelligence_index": 58,
+     "coding_index": 62,
+     "agentic_index": 55,
+     "finance_and_accounting_index": 55,
+     "legal_index": 53
+    }
+   }
+  },
+  {
+   "id": "borealis/mini",
+   "name": "borealis/mini",
+   "pricing": {
+    "prompt": "0.0000001000",
+    "completion": "0.0000004000"
+   },
+   "context_length": 64000,
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ]
+   },
+   "benchmarks": {
+    "artificial_analysis": {
+     "intelligence_index": 24,
+     "coding_index": 22,
+     "agentic_index": 18,
+     "finance_and_accounting_index": 21,
+     "legal_index": 19
+    }
+   }
+  },
+  {
+   "id": "borealis/pro",
+   "name": "borealis/pro",
+   "pricing": {
+    "prompt": "0.0000011000",
+    "completion": "0.0000044000",
+    "input_cache_read": "0.0000001100"
+   },
+   "context_length": 256000,
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ]
+   },
+   "benchmarks": {
+    "artificial_analysis": {
+     "intelligence_index": 49,
+     "coding_index": 51,
+     "agentic_index": 44,
+     "finance_and_accounting_index": 46,
+     "legal_index": 44
+    }
+   }
+  },
+  {
+   "id": "borealis/pro:batch",
+   "name": "borealis/pro:batch",
+   "pricing": {
+    "prompt": "0.0000005500",
+    "completion": "0.0000022000"
+   },
+   "context_length": 256000,
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ]
+   },
+   "benchmarks": {
+    "artificial_analysis": {
+     "intelligence_index": 49,
+     "coding_index": 51,
+     "agentic_index": 44,
+     "finance_and_accounting_index": 46,
+     "legal_index": 44
+    }
+   }
+  },
+  {
+   "id": "cirrus/flash",
+   "name": "cirrus/flash",
+   "pricing": {
+    "prompt": "0.0000002100",
+    "completion": "0.0000008500"
+   },
+   "context_length": 1000000,
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image"
+    ]
+   },
+   "benchmarks": {
+    "artificial_analysis": {
+     "intelligence_index": 37,
+     "coding_index": 33,
+     "agentic_index": 30,
+     "finance_and_accounting_index": 34,
+     "legal_index": 32
+    }
+   }
+  },
+  {
+   "id": "cirrus/ultra",
+   "name": "cirrus/ultra",
+   "pricing": {
+    "prompt": "0.0000050000",
+    "completion": "0.0000250000",
+    "input_cache_read": "0.0000005000"
+   },
+   "context_length": 1000000,
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image"
+    ]
+   },
+   "benchmarks": {
+    "artificial_analysis": {
+     "intelligence_index": 61,
+     "coding_index": 60,
+     "agentic_index": 58,
+     "finance_and_accounting_index": 58,
+     "legal_index": 56
+    }
+   }
+  },
+  {
+   "id": "delta/coder",
+   "name": "delta/coder",
+   "pricing": {
+    "prompt": "0.0000006000",
+    "completion": "0.0000024000"
+   },
+   "context_length": 200000,
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ]
+   },
+   "benchmarks": {
+    "artificial_analysis": {
+     "intelligence_index": 40,
+     "coding_index": 55,
+     "agentic_index": 46,
+     "finance_and_accounting_index": 37,
+     "legal_index": 35
+    }
+   }
+  },
+  {
+   "id": "delta/coder:free",
+   "name": "delta/coder:free",
+   "pricing": {
+    "prompt": "0.0000000000",
+    "completion": "0.0000000000"
+   },
+   "context_length": 200000,
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ]
+   },
+   "benchmarks": {
+    "artificial_analysis": {
+     "intelligence_index": 40,
+     "coding_index": 55,
+     "agentic_index": 46,
+     "finance_and_accounting_index": 37,
+     "legal_index": 35
+    }
+   }
+  },
+  {
+   "id": "epsilon/unrated",
+   "name": "epsilon/unrated",
+   "pricing": {
+    "prompt": "0.0000000100",
+    "completion": "0.0000000100"
+   },
+   "context_length": 128000,
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ]
+   }
+  },
+  {
+   "id": "openrouter/auto",
+   "name": "openrouter/auto",
+   "pricing": {
+    "prompt": "-1.0000000000",
+    "completion": "-1.0000000000"
+   },
+   "context_length": 2000000,
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ]
+   }
+  }
+ ]
+}

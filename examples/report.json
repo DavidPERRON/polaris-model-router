@@ -1,0 +1,10 @@
+{
+  "name": "Forty-page research report",
+  "steps": [
+    {"name": "sort the sources", "profile": "general", "level": "low", "tokens_in": 120000, "tokens_out": 6000},
+    {"name": "extract key findings", "profile": "analysis", "level": "standard", "tokens_in": 60000, "tokens_out": 8000},
+    {"name": "write the chapters", "profile": "writing", "level": "high", "tokens_in": 30000, "tokens_out": 12000, "repeat": 6, "cached_share": 0.5},
+    {"name": "independent review", "profile": "analysis", "level": "high", "tokens_in": 80000, "tokens_out": 4000},
+    {"name": "transcribe audio", "profile": "general", "level": "low", "tokens_in": 1000, "tokens_out": 200, "gpu_hours": 0.5, "gpu_rate": 0.74}
+  ]
+}
